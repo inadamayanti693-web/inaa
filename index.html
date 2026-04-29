@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Liburan Keluarga 💕</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive;
+      background: linear-gradient(135deg, #ffc0cb, #ffffff);
+      text-align: center;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    h1 {
+      margin-top: 50px;
+      color: #ff4d88;
+    }
+
+    .container {
+      margin-top: 50px;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+      margin: 10px;
+      transition: 0.3s;
+    }
+
+    #yesBtn {
+      background-color: #ff66a3;
+      color: white;
+    }
+
+    #yesBtn:hover {
+      background-color: #ff3385;
+    }
+
+    #noBtn {
+      background-color: #ffffff;
+      color: #ff66a3;
+      border: 2px solid #ff66a3;
+      position: absolute;
+    }
+
+    #message {
+      font-size: 22px;
+      color: #ff3385;
+      margin-top: 30px;
+      display: none;
+    }
+
+    .stickers {
+      font-size: 40px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>💖 Mau pergi liburan sama keluarga nggak? 💖</h1>
+
+  <div class="stickers">
+    🌸 🏖️ 👨‍👩‍👧‍👦 💕 🌈
+  </div>
+
+  <div class="container">
+    <button id="yesBtn">Ya 😊</button>
+    <button id="noBtn">Tidak 😅</button>
+  </div>
+
+  <div id="message">
+    Yeayyy! 🥳💕  
+    Liburan bareng keluarga itu seru banget! 🌴✨  
+    Semoga jadi momen bahagia yaa 💖
+  </div>
+
+  <script>
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const message = document.getElementById("message");
+
+    // posisi awal tombol "Tidak"
+    noBtn.style.top = "300px";
+    noBtn.style.left = "50%";
+
+    // tombol tidak kabur 😆
+    noBtn.addEventListener("mouseover", function() {
+      const x = Math.random() * (window.innerWidth - 100);
+      const y = Math.random() * (window.innerHeight - 50);
+
+      noBtn.style.left = x + "px";
+      noBtn.style.top = y + "px";
+    });
+
+    // kalau klik YA
+    yesBtn.addEventListener("click", function() {
+      message.style.display = "block";
+    });
+  </script>
+
+</body>
+</html>
